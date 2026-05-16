@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nature-Friendly palette — Greens/Earth tones as per spec -->
+    <color name="forest_deep">#1B4332</color>
+    <color name="forest_green">#2D6A4F</color>
+    <color name="medium_green">#40916C</color>
+    <color name="light_green">#74C69D</color>
+    <color name="pale_green">#D8F3DC</color>
+    <color name="cream">#FEFAE0</color>
+    <color name="earth_brown">#7F5539</color>
+    <color name="dark_text">#1B1B1B</color>
+    <color name="medium_grey">#6B7280</color>
+    <color name="success_green">#059669</color>
+    <color name="warning_orange">#F4A261</color>
+    <color name="error_red">#DC2626</color>
+</resources>

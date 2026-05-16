@@ -1,0 +1,39 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file
+local.properties
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK/AAB files
+*.apk
+*.aab
+output-metadata.json
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# Keystore files
+*.jks
+*.keystore
+
+# Firebase / Google Services
+google-services.json
+
+# Android Profiling
+*.hprof
